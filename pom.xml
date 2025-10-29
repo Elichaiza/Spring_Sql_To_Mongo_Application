@@ -9,7 +9,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.2.2</version> <!-- או גרסה עדכנית -->
+		<version>3.2.2</version>
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 
@@ -21,7 +21,7 @@
 	<packaging>jar</packaging>
 
 	<properties>
-		<java.version>17</java.version> <!-- או 21 אם תרצה -->
+		<java.version>17</java.version>
 	</properties>
 
 	<dependencies>
@@ -57,7 +57,7 @@
 			<optional>true</optional>
 		</dependency>
 
-		<!-- Spring Boot Starter Test (לבדיקות, אופציונלי כרגע) -->
+		<!-- Spring Boot Starter Test -->
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-test</artifactId>
@@ -67,7 +67,7 @@
 
 	<build>
 		<plugins>
-			<!-- Plugin להפעלת Spring Boot -->
+			<!-- Plugin  Spring Boot -->
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>

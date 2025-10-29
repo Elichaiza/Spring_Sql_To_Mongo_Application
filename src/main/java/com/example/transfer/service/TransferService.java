@@ -32,7 +32,7 @@ public class TransferService {
             System.out.println("Saved to Mongo: " + mongoPerson);
         }
 
-        return "Transfer complete!";
+        return "Transfer complete! :)";
     }
 
 }
