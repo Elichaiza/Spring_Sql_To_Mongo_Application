@@ -1,8 +1,8 @@
 package com.example.transfer.controller;
 
+import com.example.transfer.service.TransferResult;
 import com.example.transfer.service.TransferService;
-import org.springframework.stereotype.Service;
-import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
@@ -14,8 +14,8 @@ public class TransferController {
         this.transferService = transferService;
     }
 
-    @GetMapping("/run")
-    public String runTransfer() {
-        return transferService.transferData();
+    @PostMapping("/transfers")
+    public TransferResult startTransfer() {
+        return transferService.transferAll();
     }
 }
